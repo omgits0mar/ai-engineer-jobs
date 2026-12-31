@@ -1,8 +1,8 @@
 # 🤖 AI & ML Jobs — Company Careers Directory
 
-![Companies](https://img.shields.io/badge/companies-213-blue) ![License](https://img.shields.io/badge/license-MIT-lightgrey) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
+![Companies](https://img.shields.io/badge/companies-214-blue) ![License](https://img.shields.io/badge/license-MIT-lightgrey) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
 
-A curated, community-maintained directory of **213 companies** hiring for **AI / ML / Data / Software** roles — every link points to the company's **careers site or LinkedIn Jobs tab** (never a homepage). Built for engineers to loop through and apply.
+A curated, community-maintained directory of **214 companies** hiring for **AI / ML / Data / Software** roles — every link points to the company's **careers site or LinkedIn Jobs tab** (never a homepage). Built for engineers to loop through and apply.
 
 🔗 **Browse the eye-friendly version:** [**omgits0mar.github.io/ai-engineer-jobs**](https://omgits0mar.github.io/ai-engineer-jobs/) — searchable, filterable, and every link opens in a **new tab**.
 
@@ -114,117 +114,118 @@ A curated, community-maintained directory of **213 companies** hiring for **AI /
 | 100 | Koinz | [Apply / View](https://koinz.teamtailor.com/) |
 | 101 | Lenme | [Apply / View](https://lenme.com/careers) |
 | 102 | LingoAI | [Apply / View](https://www.linkedin.com/company/lingoaitechnology/jobs/) |
-| 103 | Logatta AI | [Apply / View](https://www.linkedin.com/company/logatta/jobs/) |
-| 104 | Lumin AI | [Apply / View](https://wuzzuf.net/jobs/careers/Excel-Systems-LLC-Egypt-13729) |
-| 105 | LyRise AI | [Apply / View](https://www.linkedin.com/company/lyriseai/jobs/) |
-| 106 | Malomatia | [Apply / View](https://fa-eyhb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs?mode=location) |
-| 107 | Mastercard | [Apply / View](https://careers.mastercard.com/us/en) |
-| 108 | Mawdoo3 | [Apply / View](https://www.linkedin.com/company/mawdoo3-com/jobs/) |
-| 109 | MaxAB | [Apply / View](https://careers.maxab.io/) |
-| 110 | McKinsey & Company | [Apply / View](https://www.mckinsey.com/careers/search-jobs) |
-| 111 | MegaSoft | [Apply / View](https://wuzzuf.net/jobs/careers/MegaSoft-Egypt-4107) |
-| 112 | Mendel AI | [Apply / View](https://www.linkedin.com/company/mendel-ai/jobs/) |
-| 113 | MerQ | [Apply / View](https://www.linkedin.com/company/merq/jobs/) |
-| 114 | Meta | [Apply / View](https://www.metacareers.com/jobs) |
-| 115 | Microsoft | [Apply / View](https://jobs.careers.microsoft.com/global/en/search) |
-| 116 | MNT-Halan | [Apply / View](https://jobs.halan.com/) |
-| 117 | MobiDev | [Apply / View](https://mobidev.biz/vacancies) |
-| 118 | Mobily | [Apply / View](https://www.linkedin.com/company/mobily/jobs/) |
-| 119 | Mozn | [Apply / View](https://apply.workable.com/mozn-ai/) |
-| 120 | Mwasalat Misr | [Apply / View](https://mwasalatmisr.com/careers/) |
-| 121 | Nawy | [Apply / View](https://apply.workable.com/nawy-real-estate/) |
-| 122 | Nebius | [Apply / View](https://careers.nebius.com/) |
-| 123 | NEOM | [Apply / View](https://neom.jobs2web.com/search/?createNewAlert=false&q=data+science) |
-| 124 | Nestlé | [Apply / View](https://www.nestle.com/jobs/search-jobs) |
-| 125 | Netflix | [Apply / View](https://jobs.netflix.com/) |
-| 126 | Noases AI | [Apply / View](https://wuzzuf.net/jobs/careers/parmagyat-Egypt-93597) |
-| 127 | noon | [Apply / View](https://www.linkedin.com/company/nooncom/jobs/) |
-| 128 | NVIDIA | [Apply / View](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite) |
-| 129 | Odoo | [Apply / View](https://www.odoo.com/jobs?all_countries=1) |
-| 130 | OpenAI | [Apply / View](https://openai.com/careers/search/) |
-| 131 | Optima Care AI | [Apply / View](https://www.linkedin.com/company/um-re/jobs/) |
-| 132 | Optiver | [Apply / View](https://optiver.com/working-at-optiver/career-opportunities/) |
-| 133 | Optomatica | [Apply / View](https://www.linkedin.com/company/optomatica/jobs/) |
-| 134 | Oracle | [Apply / View](https://www.oracle.com/eg/careers/) |
-| 135 | Orange Egypt | [Apply / View](https://www.careers-page.com/orange-eg#openings) |
-| 136 | Orion Innovation | [Apply / View](https://www.orioninnovation.com/careers/) |
-| 137 | Ovise | [Apply / View](https://www.linkedin.com/company/ovise/jobs/) |
-| 138 | Path Solutions | [Apply / View](https://www.azentio.com/careers) |
-| 139 | Paymob | [Apply / View](https://wuzzuf.net/jobs/careers/Paymob-Solutions-Egypt-43747) |
-| 140 | PayPal | [Apply / View](https://careers.pypl.com/home/) |
-| 141 | Pegasus | [Apply / View](https://www.pegasus-oe.com/careers/) |
-| 142 | Pianat.ai | [Apply / View](https://pianat.zohorecruit.com/jobs/Careers) |
-| 143 | Pinterest | [Apply / View](https://www.pinterestcareers.com/jobs/) |
-| 144 | Pixellion | [Apply / View](https://www.pixelliongroup.com/careers) |
-| 145 | Presight (G42) | [Apply / View](https://wuzzuf.net/jobs/careers/Presight-United%20Arab%20Emirates-100224) |
-| 146 | Pro Dev Tech | [Apply / View](https://wuzzuf.net/jobs/careers/Pro%20Dev%20Tech-Egypt-96274) |
-| 147 | Procter & Gamble (P&G) | [Apply / View](https://www.pgcareers.com/us/en/search-results) |
-| 148 | PwC | [Apply / View](https://www.pwc.com/gx/en/careers/experienced-job-search/results.html) |
-| 149 | Qualcomm | [Apply / View](https://careers.qualcomm.com/careers) |
-| 150 | Rackspace | [Apply / View](https://jobs.lever.co/rackspace) |
-| 151 | Raisa Energy | [Apply / View](https://www.linkedin.com/company/raisa-energy/jobs/) |
-| 152 | Rawaj-HCM | [Apply / View](https://www.linkedin.com/company/rawaj-hcm/jobs/) |
-| 153 | Raya | [Apply / View](https://careers.rayacorp.com/) |
-| 154 | RDI | [Apply / View](https://rdi-eg.ai/careers/) |
-| 155 | Rekrut AI | [Apply / View](https://www.linkedin.com/company/rekrut-ai/jobs/) |
-| 156 | Riot Games | [Apply / View](https://www.riotgames.com/en/work-with-us/jobs) |
-| 157 | Robusta | [Apply / View](https://wuzzuf.net/jobs/careers/Robusta-Egypt-7927) |
-| 158 | Rology | [Apply / View](https://rology.ai/careers/) |
-| 159 | sahl | [Apply / View](https://sahl.recruitee.com/) |
-| 160 | Samsara | [Apply / View](https://www.samsara.com/company/careers/roles/) |
-| 161 | Scopic | [Apply / View](https://careers.scopicsoftware.com/) |
-| 162 | SGT | [Apply / View](https://www.linkedin.com/company/sgt-egypt/jobs/) |
-| 163 | Si-Ware Systems | [Apply / View](https://www.linkedin.com/company/si-ware-systems/jobs/) |
-| 164 | Siemens | [Apply / View](https://jobs.siemens.com/) |
-| 165 | Smart Eye | [Apply / View](https://smarteye.se/career/) |
-| 166 | Smsm AI | [Apply / View](https://www.linkedin.com/company/smsmai/jobs/) |
-| 167 | Soho Square Solutions | [Apply / View](https://sohosquaresolutions.com/careers/) |
-| 168 | Speakol | [Apply / View](https://www.linkedin.com/company/speakolads/jobs/) |
-| 169 | SSC HR Solutions | [Apply / View](https://apply.workable.com/ssc-hr/) |
-| 170 | stc | [Apply / View](https://www.linkedin.com/company/stc/jobs/) |
-| 171 | Stratochem | [Apply / View](https://www.linkedin.com/company/stratochem-services/jobs/) |
-| 172 | Sumerge | [Apply / View](https://www.linkedin.com/company/sumerge/jobs/) |
-| 173 | SURE International Technology | [Apply / View](https://beta.sure.com.sa/en/join-us/) |
-| 174 | Swvl | [Apply / View](https://www.linkedin.com/company/swvl/jobs/) |
-| 175 | Synapse Analytics | [Apply / View](https://synapseanalytics.recruitee.com/) |
-| 176 | SynergisticIT | [Apply / View](https://www1.jobdiva.com/portal/?a=ygjdnwl6apzmff6t82vdutfvbydrtq07d9es5jck4la1ce7huuaom4zlm4i0c94q) |
-| 177 | Sypron | [Apply / View](https://www.linkedin.com/company/sypron/jobs/) |
-| 178 | TA Telecom | [Apply / View](https://www.linkedin.com/company/tatelecom/jobs/) |
-| 179 | TachyHealth | [Apply / View](https://www.tachyhealth.com/careers) |
-| 180 | Tactful | [Apply / View](https://tactful.ai/careers) |
-| 181 | Tagaddod | [Apply / View](https://www.linkedin.com/company/tagaddod/jobs/) |
-| 182 | talabat | [Apply / View](https://www.linkedin.com/company/talabat-com/jobs/) |
-| 183 | Tatweer MEA | [Apply / View](https://www.tatweermea.com/Home/Careers) |
-| 184 | Technology Innovation Institute (TII) | [Apply / View](https://careers.tii.ae/us/en/search-results) |
-| 185 | Tensorgraph | [Apply / View](https://www.linkedin.com/company/tensorgraph/jobs/) |
-| 186 | Teradata | [Apply / View](https://careers.teradata.com/) |
-| 187 | The FutureList (job board) | [Apply / View](https://www.thefuturelist.com/) |
-| 188 | Thndr | [Apply / View](https://thndr-talent.freshteam.com/jobs) |
-| 189 | TPay Mobile | [Apply / View](https://tpaymobile.com/careers/) |
-| 190 | Trella | [Apply / View](https://www.linkedin.com/company/trellaapp/jobs/) |
-| 191 | Turing | [Apply / View](https://www.turing.com/remote-developer-jobs) |
-| 192 | Uber | [Apply / View](https://www.uber.com/us/en/careers/list/) |
-| 193 | Unifonic | [Apply / View](https://jobs.unifonic.com/) |
-| 194 | Unikie | [Apply / View](https://odoo.unikie.com/jobs) |
-| 195 | Usy tech | [Apply / View](https://usytech.com/careers/) |
-| 196 | Valeo | [Apply / View](https://valeo.wd3.myworkdayjobs.com/en-US/valeo_jobs) |
-| 197 | Valify | [Apply / View](https://valify-solutions.zohorecruit.com/jobs/Careers) |
-| 198 | VCloud AI | [Apply / View](https://www.linkedin.com/company/vcloudivr/jobs/) |
-| 199 | VectorShift | [Apply / View](https://www.linkedin.com/company/vectorshift/jobs/) |
-| 200 | Velents | [Apply / View](https://www.linkedin.com/company/velents/jobs/) |
-| 201 | Vezeeta | [Apply / View](https://wuzzuf.net/jobs/careers/Vezeeta-Egypt-118043) |
-| 202 | Vodafone | [Apply / View](https://jobs.vodafone.com/careers/) |
-| 203 | Voyance Health | [Apply / View](https://voyance.health/career/) |
-| 204 | Wakeb Data | [Apply / View](https://www.linkedin.com/company/wakeb-data/jobs/) |
-| 205 | webAI | [Apply / View](https://www.webai.com/careers) |
-| 206 | Wego | [Apply / View](https://careers.wego.com/jobs) |
-| 207 | WideBot | [Apply / View](https://www.linkedin.com/company/widebot/jobs/) |
-| 208 | Wuzzuf | [Apply / View](https://wuzzuf.net/) |
-| 209 | Xtrava | [Apply / View](https://www.linkedin.com/company/xtrava/jobs/) |
-| 210 | Yeah! Global | [Apply / View](https://www.careers-page.com/yeah-global) |
-| 211 | Z2data | [Apply / View](https://www.linkedin.com/company/z2data/jobs/) |
-| 212 | Zain KSA | [Apply / View](https://www.linkedin.com/company/zain-ksa/jobs/) |
-| 213 | Ztechnium | [Apply / View](https://ztechnium.com/en/careers) |
+| 103 | Linglu Link (China) | [Apply / View](https://gist.github.com/fuxiuht/d1f780f47b79dfa7712fb96ae5958445) |
+| 104 | Logatta AI | [Apply / View](https://www.linkedin.com/company/logatta/jobs/) |
+| 105 | Lumin AI | [Apply / View](https://wuzzuf.net/jobs/careers/Excel-Systems-LLC-Egypt-13729) |
+| 106 | LyRise AI | [Apply / View](https://www.linkedin.com/company/lyriseai/jobs/) |
+| 107 | Malomatia | [Apply / View](https://fa-eyhb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs?mode=location) |
+| 108 | Mastercard | [Apply / View](https://careers.mastercard.com/us/en) |
+| 109 | Mawdoo3 | [Apply / View](https://www.linkedin.com/company/mawdoo3-com/jobs/) |
+| 110 | MaxAB | [Apply / View](https://careers.maxab.io/) |
+| 111 | McKinsey & Company | [Apply / View](https://www.mckinsey.com/careers/search-jobs) |
+| 112 | MegaSoft | [Apply / View](https://wuzzuf.net/jobs/careers/MegaSoft-Egypt-4107) |
+| 113 | Mendel AI | [Apply / View](https://www.linkedin.com/company/mendel-ai/jobs/) |
+| 114 | MerQ | [Apply / View](https://www.linkedin.com/company/merq/jobs/) |
+| 115 | Meta | [Apply / View](https://www.metacareers.com/jobs) |
+| 116 | Microsoft | [Apply / View](https://jobs.careers.microsoft.com/global/en/search) |
+| 117 | MNT-Halan | [Apply / View](https://jobs.halan.com/) |
+| 118 | MobiDev | [Apply / View](https://mobidev.biz/vacancies) |
+| 119 | Mobily | [Apply / View](https://www.linkedin.com/company/mobily/jobs/) |
+| 120 | Mozn | [Apply / View](https://apply.workable.com/mozn-ai/) |
+| 121 | Mwasalat Misr | [Apply / View](https://mwasalatmisr.com/careers/) |
+| 122 | Nawy | [Apply / View](https://apply.workable.com/nawy-real-estate/) |
+| 123 | Nebius | [Apply / View](https://careers.nebius.com/) |
+| 124 | NEOM | [Apply / View](https://neom.jobs2web.com/search/?createNewAlert=false&q=data+science) |
+| 125 | Nestlé | [Apply / View](https://www.nestle.com/jobs/search-jobs) |
+| 126 | Netflix | [Apply / View](https://jobs.netflix.com/) |
+| 127 | Noases AI | [Apply / View](https://wuzzuf.net/jobs/careers/parmagyat-Egypt-93597) |
+| 128 | noon | [Apply / View](https://www.linkedin.com/company/nooncom/jobs/) |
+| 129 | NVIDIA | [Apply / View](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite) |
+| 130 | Odoo | [Apply / View](https://www.odoo.com/jobs?all_countries=1) |
+| 131 | OpenAI | [Apply / View](https://openai.com/careers/search/) |
+| 132 | Optima Care AI | [Apply / View](https://www.linkedin.com/company/um-re/jobs/) |
+| 133 | Optiver | [Apply / View](https://optiver.com/working-at-optiver/career-opportunities/) |
+| 134 | Optomatica | [Apply / View](https://www.linkedin.com/company/optomatica/jobs/) |
+| 135 | Oracle | [Apply / View](https://www.oracle.com/eg/careers/) |
+| 136 | Orange Egypt | [Apply / View](https://www.careers-page.com/orange-eg#openings) |
+| 137 | Orion Innovation | [Apply / View](https://www.orioninnovation.com/careers/) |
+| 138 | Ovise | [Apply / View](https://www.linkedin.com/company/ovise/jobs/) |
+| 139 | Path Solutions | [Apply / View](https://www.azentio.com/careers) |
+| 140 | Paymob | [Apply / View](https://wuzzuf.net/jobs/careers/Paymob-Solutions-Egypt-43747) |
+| 141 | PayPal | [Apply / View](https://careers.pypl.com/home/) |
+| 142 | Pegasus | [Apply / View](https://www.pegasus-oe.com/careers/) |
+| 143 | Pianat.ai | [Apply / View](https://pianat.zohorecruit.com/jobs/Careers) |
+| 144 | Pinterest | [Apply / View](https://www.pinterestcareers.com/jobs/) |
+| 145 | Pixellion | [Apply / View](https://www.pixelliongroup.com/careers) |
+| 146 | Presight (G42) | [Apply / View](https://wuzzuf.net/jobs/careers/Presight-United%20Arab%20Emirates-100224) |
+| 147 | Pro Dev Tech | [Apply / View](https://wuzzuf.net/jobs/careers/Pro%20Dev%20Tech-Egypt-96274) |
+| 148 | Procter & Gamble (P&G) | [Apply / View](https://www.pgcareers.com/us/en/search-results) |
+| 149 | PwC | [Apply / View](https://www.pwc.com/gx/en/careers/experienced-job-search/results.html) |
+| 150 | Qualcomm | [Apply / View](https://careers.qualcomm.com/careers) |
+| 151 | Rackspace | [Apply / View](https://jobs.lever.co/rackspace) |
+| 152 | Raisa Energy | [Apply / View](https://www.linkedin.com/company/raisa-energy/jobs/) |
+| 153 | Rawaj-HCM | [Apply / View](https://www.linkedin.com/company/rawaj-hcm/jobs/) |
+| 154 | Raya | [Apply / View](https://careers.rayacorp.com/) |
+| 155 | RDI | [Apply / View](https://rdi-eg.ai/careers/) |
+| 156 | Rekrut AI | [Apply / View](https://www.linkedin.com/company/rekrut-ai/jobs/) |
+| 157 | Riot Games | [Apply / View](https://www.riotgames.com/en/work-with-us/jobs) |
+| 158 | Robusta | [Apply / View](https://wuzzuf.net/jobs/careers/Robusta-Egypt-7927) |
+| 159 | Rology | [Apply / View](https://rology.ai/careers/) |
+| 160 | sahl | [Apply / View](https://sahl.recruitee.com/) |
+| 161 | Samsara | [Apply / View](https://www.samsara.com/company/careers/roles/) |
+| 162 | Scopic | [Apply / View](https://careers.scopicsoftware.com/) |
+| 163 | SGT | [Apply / View](https://www.linkedin.com/company/sgt-egypt/jobs/) |
+| 164 | Si-Ware Systems | [Apply / View](https://www.linkedin.com/company/si-ware-systems/jobs/) |
+| 165 | Siemens | [Apply / View](https://jobs.siemens.com/) |
+| 166 | Smart Eye | [Apply / View](https://smarteye.se/career/) |
+| 167 | Smsm AI | [Apply / View](https://www.linkedin.com/company/smsmai/jobs/) |
+| 168 | Soho Square Solutions | [Apply / View](https://sohosquaresolutions.com/careers/) |
+| 169 | Speakol | [Apply / View](https://www.linkedin.com/company/speakolads/jobs/) |
+| 170 | SSC HR Solutions | [Apply / View](https://apply.workable.com/ssc-hr/) |
+| 171 | stc | [Apply / View](https://www.linkedin.com/company/stc/jobs/) |
+| 172 | Stratochem | [Apply / View](https://www.linkedin.com/company/stratochem-services/jobs/) |
+| 173 | Sumerge | [Apply / View](https://www.linkedin.com/company/sumerge/jobs/) |
+| 174 | SURE International Technology | [Apply / View](https://beta.sure.com.sa/en/join-us/) |
+| 175 | Swvl | [Apply / View](https://www.linkedin.com/company/swvl/jobs/) |
+| 176 | Synapse Analytics | [Apply / View](https://synapseanalytics.recruitee.com/) |
+| 177 | SynergisticIT | [Apply / View](https://www1.jobdiva.com/portal/?a=ygjdnwl6apzmff6t82vdutfvbydrtq07d9es5jck4la1ce7huuaom4zlm4i0c94q) |
+| 178 | Sypron | [Apply / View](https://www.linkedin.com/company/sypron/jobs/) |
+| 179 | TA Telecom | [Apply / View](https://www.linkedin.com/company/tatelecom/jobs/) |
+| 180 | TachyHealth | [Apply / View](https://www.tachyhealth.com/careers) |
+| 181 | Tactful | [Apply / View](https://tactful.ai/careers) |
+| 182 | Tagaddod | [Apply / View](https://www.linkedin.com/company/tagaddod/jobs/) |
+| 183 | talabat | [Apply / View](https://www.linkedin.com/company/talabat-com/jobs/) |
+| 184 | Tatweer MEA | [Apply / View](https://www.tatweermea.com/Home/Careers) |
+| 185 | Technology Innovation Institute (TII) | [Apply / View](https://careers.tii.ae/us/en/search-results) |
+| 186 | Tensorgraph | [Apply / View](https://www.linkedin.com/company/tensorgraph/jobs/) |
+| 187 | Teradata | [Apply / View](https://careers.teradata.com/) |
+| 188 | The FutureList (job board) | [Apply / View](https://www.thefuturelist.com/) |
+| 189 | Thndr | [Apply / View](https://thndr-talent.freshteam.com/jobs) |
+| 190 | TPay Mobile | [Apply / View](https://tpaymobile.com/careers/) |
+| 191 | Trella | [Apply / View](https://www.linkedin.com/company/trellaapp/jobs/) |
+| 192 | Turing | [Apply / View](https://www.turing.com/remote-developer-jobs) |
+| 193 | Uber | [Apply / View](https://www.uber.com/us/en/careers/list/) |
+| 194 | Unifonic | [Apply / View](https://jobs.unifonic.com/) |
+| 195 | Unikie | [Apply / View](https://odoo.unikie.com/jobs) |
+| 196 | Usy tech | [Apply / View](https://usytech.com/careers/) |
+| 197 | Valeo | [Apply / View](https://valeo.wd3.myworkdayjobs.com/en-US/valeo_jobs) |
+| 198 | Valify | [Apply / View](https://valify-solutions.zohorecruit.com/jobs/Careers) |
+| 199 | VCloud AI | [Apply / View](https://www.linkedin.com/company/vcloudivr/jobs/) |
+| 200 | VectorShift | [Apply / View](https://www.linkedin.com/company/vectorshift/jobs/) |
+| 201 | Velents | [Apply / View](https://www.linkedin.com/company/velents/jobs/) |
+| 202 | Vezeeta | [Apply / View](https://wuzzuf.net/jobs/careers/Vezeeta-Egypt-118043) |
+| 203 | Vodafone | [Apply / View](https://jobs.vodafone.com/careers/) |
+| 204 | Voyance Health | [Apply / View](https://voyance.health/career/) |
+| 205 | Wakeb Data | [Apply / View](https://www.linkedin.com/company/wakeb-data/jobs/) |
+| 206 | webAI | [Apply / View](https://www.webai.com/careers) |
+| 207 | Wego | [Apply / View](https://careers.wego.com/jobs) |
+| 208 | WideBot | [Apply / View](https://www.linkedin.com/company/widebot/jobs/) |
+| 209 | Wuzzuf | [Apply / View](https://wuzzuf.net/) |
+| 210 | Xtrava | [Apply / View](https://www.linkedin.com/company/xtrava/jobs/) |
+| 211 | Yeah! Global | [Apply / View](https://www.careers-page.com/yeah-global) |
+| 212 | Z2data | [Apply / View](https://www.linkedin.com/company/z2data/jobs/) |
+| 213 | Zain KSA | [Apply / View](https://www.linkedin.com/company/zain-ksa/jobs/) |
+| 214 | Ztechnium | [Apply / View](https://ztechnium.com/en/careers) |
 
 > *Note: GitHub renders markdown links in the **same tab** (a platform limitation). Use the [web version](https://omgits0mar.github.io/ai-engineer-jobs/) above for new-tab links.*
 
